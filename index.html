@@ -3,25 +3,40 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Anas M. Wagih | Electronics & Embedded Systems Engineer</title>
-    <meta name="description" content="Portfolio of Anas M. Wagih - Electronics and Communication Engineering student specializing in Embedded Systems, IoT, and AI" />
-    <meta name="author" content="Anas M. Wagih" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
-
-    <meta property="og:title" content="Anas M. Wagih | Electronics & Embedded Systems Engineer" />
-    <meta property="og:description" content="Portfolio of Anas M. Wagih - Electronics and Communication Engineering student specializing in Embedded Systems, IoT, and AI" />
+    <meta name="theme-color" content="#fafaf8" />
+    <title>Anas Wagih | Software &amp; Embedded Systems</title>
+    <meta
+      name="description"
+      content="I’m Anas Wagih, a developer in Cairo. I design circuit boards for AI and write the software that runs on them. Explore Coulomb, BitBlock and my open hardware."
+    />
+    <meta name="author" content="Anas Wagih" />
+    <meta
+      property="og:title"
+      content="Anas Wagih | Software &amp; Embedded Systems"
+    />
+    <meta
+      property="og:description"
+      content="Browser tools, open hardware and machine learning on microcontrollers. Work by Anas Wagih in Cairo, Egypt."
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
-
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:site" content="@lovable_dev" />
-    <meta name="twitter:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+    <link rel="icon" type="image/svg+xml" href="./mark.svg" />
+    <script>
+      try {
+        if (localStorage.getItem("theme") === "dark") {
+          document.documentElement.dataset.theme = "dark";
+          document.querySelector('meta[name="theme-color"]').content =
+            "#121212";
+        }
+      } catch {}
+    </script>
   </head>
-
   <body>
     <div id="root"></div>
+    <noscript
+      >Anas Wagih · Software &amp; Embedded Systems ·
+      <a href="https://github.com/AnasWagih25">GitHub</a> ·
+      <a href="mailto:anaswagih35@gmail.com">Email</a></noscript
+    >
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

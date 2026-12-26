@@ -1,0 +1,259 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 760 440" fill="none">
+<defs>
+  <linearGradient id="graphite" x1="0" y1="0" x2=".35" y2="1">
+    <stop stop-color="#4b4c5c"/><stop offset="1" stop-color="#252532"/>
+  </linearGradient>
+  <linearGradient id="screen" x2=".7" y2="1">
+    <stop stop-color="#242438"/><stop offset=".5" stop-color="#10111e"/><stop offset="1" stop-color="#191926"/>
+  </linearGradient>
+  <linearGradient id="aluminium">
+    <stop stop-color="#9a908d"/><stop offset=".16" stop-color="#e4d2b5"/><stop offset=".33" stop-color="#fff2d5"/><stop offset=".69" stop-color="#ac9990"/><stop offset=".86" stop-color="#857875"/><stop offset="1" stop-color="#b2a5a1"/>
+  </linearGradient>
+  <linearGradient id="barrel">
+    <stop stop-color="#181823"/><stop offset=".1" stop-color="#282738"/><stop offset=".29" stop-color="#4f5061"/><stop offset=".44" stop-color="#303143"/><stop offset=".76" stop-color="#10101b"/><stop offset="1" stop-color="#20202c"/>
+  </linearGradient>
+  <radialGradient id="glass" cx=".36" cy=".24" r=".88">
+    <stop stop-color="#babede"/><stop offset=".33" stop-color="#585e81"/><stop offset=".66" stop-color="#17172a"/><stop offset="1" stop-color="#73566a"/>
+  </radialGradient>
+  <radialGradient id="shadow"><stop stop-color="#601108" stop-opacity=".68"/><stop offset=".62" stop-color="#8d1c08" stop-opacity=".29"/><stop offset="1" stop-color="#9e2104" stop-opacity="0"/></radialGradient>
+  <linearGradient id="fade" x2="0" y2="1">
+    <stop stop-color="white" stop-opacity="0"/><stop offset=".22" stop-color="white"/><stop offset=".8" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/>
+  </linearGradient>
+  <pattern id="grid" width="32" height="17.92" patternUnits="userSpaceOnUse">
+    <path d="M0 0 32 17.92M0 17.92 32 0" stroke="#fff7da" stroke-opacity=".17" stroke-width=".85"/>
+  </pattern>
+  <mask id="plane"><path fill="url(#fade)" d="M0 0h760v440H0z"/></mask>
+  <g id="contact">
+    <ellipse rx="5.6" ry="3.6" fill="#fff2d7"/><ellipse rx="2.7" ry="1.68" fill="#d74b2b"/>
+  </g>
+  <g id="pad">
+    <path d="M-9 -3.36 -3 -6.72 8 -.56 2 2.8Z" fill="#c29a72" stroke="#f9e8c9" stroke-width="1.4"/>
+  </g>
+  <g id="lead" stroke-linejoin="round" stroke="#131420" stroke-width=".75">
+    <path fill="#f7ebd0" d="M-6-10.32 0-13.68 13-6.4 7-3.04Z"/>
+    <path fill="#b7a99e" d="M7-3.04 13-6.4V4.6L7 7.96Z"/>
+    <path fill="#fff2d7" d="M7 7.96 13 4.6 24 10.76 18 14.12Z"/>
+    <path fill="#8c7d79" d="M18 14.12 24 10.76V13.56L18 16.92Z"/>
+    <path fill="#675f60" d="M-6-10.32 7-3.04V7.96L18 14.12V16.92L4 9.08V-1.92L-6-7.52Z"/>
+  </g>
+  <g id="rear" stroke="#242433" stroke-width=".8" stroke-linejoin="round">
+    <path d="M0-10.64 15-19.04V-12.68L27-19.4 33-16.04V-13.24L4 3Z" fill="#8f817d"/>
+    <path d="M-6-14 9-22.4 15-19.04 0-10.64Z" fill="#fff0d8"/>
+    <path d="M0-10.64 15-19.04V-12.68L0-4.28Z" fill="#aa9f98"/>
+    <path d="M9-9.32 27-19.4 33-16.04 15-5.96Z" fill="#fff1da"/>
+  </g>
+  <g id="screw">
+    <ellipse rx="5.4" ry="3.2" fill="#f7e7c8"/>
+    <ellipse rx="2.8" ry="1.65" fill="#171721"/>
+  </g>
+  <g id="passive">
+    <path d="M0 0 13-7.28 34 4.48V13.48L21 20.76 0 9Z" fill="#1a1925"/>
+    <path d="M0 0 13-7.28 34 4.48 21 11.76Z" fill="#4c4a59"/>
+    <path d="M0 0 5 2.8v9L0 9Zm16 8.96 5 2.8v9l-5-2.8Z" fill="#cfbfa9"/>
+    <path d="M21 11.76 34 4.48v9L21 20.76Z" fill="#948881"/>
+    <path d="M0 0 13-7.28 18-4.48 5 2.8Zm16 8.96 13-7.28 5 2.8-13 7.28Z" fill="#fff2d8"/>
+  </g>
+</defs>
+<!-- Parallel routes meet the contacts along the two board axes. -->
+<g mask="url(#plane)">
+  <path d="M0 0h760v440H0z" fill="url(#grid)"/>
+  <g stroke="#ffefd1" stroke-width="2.15" stroke-linejoin="round"><g transform="translate(380 228) scale(-1 1)"><path d="M107 20.72l20 11.2h50l240 -134.4"/>
+<path d="M43 -63.28l82 -45.92"/>
+<path d="M97 26.32l20 11.2h70l240 -134.4"/>
+<path d="M53 -57.68l91 -50.96"/>
+<path d="M87 31.92l20 11.2h90l240 -134.4"/>
+<path d="M63 -52.08l63 -35.28"/>
+<path d="M77 37.52l69 38.64M240 128.8l210 117.6"/>
+<path d="M73 -46.48l72 -40.32"/>
+<path d="M67 43.12l69 38.64M230 134.4l210 117.6"/>
+<path d="M83 -40.88l22 -12.32h96"/>
+<path d="M57 48.72l69 38.64M220 140l210 117.6"/>
+<path d="M93 -35.28l22 -12.32h96"/>
+<path d="M47 54.32l69 38.64M210 145.6l210 117.6"/>
+<path d="M103 -29.68l22 -12.32h96"/>
+<path d="M37 59.92l69 38.64M200 151.2l210 117.6"/>
+<path d="M113 -24.08l22 -12.32h96"/>
+<path d="M220 -48l200 -112"/>
+<path d="M230 -42.4l200 -112"/>
+<path d="M240 -36.8l200 -112"/></g>
+<g transform="translate(380 228) scale(1 1)"><path d="M107 20.72l54 30.24h50l240 -134.4"/>
+<path d="M43 -63.28l60 -33.6"/>
+<path d="M97 26.32l54 30.24h70l240 -134.4"/>
+<path d="M53 -57.68l69 -38.64"/>
+<path d="M87 31.92l54 30.24h90l240 -134.4"/>
+<path d="M63 -52.08l41 -22.96"/>
+<path d="M77 37.52l54 30.24h110l240 -134.4"/>
+<path d="M73 -46.48l50 -28"/>
+<path d="M67 43.12l103 57.68M216 126.56l210 117.6"/>
+<path d="M83 -40.88l124 -69.44"/>
+<path d="M57 48.72l103 57.68M206 132.16l210 117.6"/>
+<path d="M93 -35.28l124 -69.44"/>
+<path d="M47 54.32l103 57.68M196 137.76l210 117.6"/>
+<path d="M103 -29.68l124 -69.44"/>
+<path d="M37 59.92l103 57.68M186 143.36l210 117.6"/>
+<path d="M113 -24.08l124 -69.44"/>
+<path d="M261 -57l160 -89.6"/>
+<path d="M271 -51.4l160 -89.6"/>
+<path d="M281 -45.8l160 -89.6"/></g>
+<path d="M348 319.16l245 137.2"/>
+<path d="M330 329.24l245 137.2"/></g>
+  <use xlink:href="#contact" transform="translate(255 118.8)"/>
+<use xlink:href="#contact" transform="translate(236 119.36)"/>
+<use xlink:href="#contact" transform="translate(254 140.64)"/>
+<use xlink:href="#contact" transform="translate(235 141.2)"/>
+<use xlink:href="#contact" transform="translate(483 131.12)"/>
+<use xlink:href="#contact" transform="translate(502 131.68)"/>
+<use xlink:href="#contact" transform="translate(484 152.96)"/>
+<use xlink:href="#contact" transform="translate(503 153.52)"/>
+<use xlink:href="#contact" transform="translate(348 319.16)"/>
+<use xlink:href="#contact" transform="translate(330 329.24)"/>
+  <g transform="translate(380 228) scale(-1 1)"><use xlink:href="#pad" transform="translate(136 70.56)"/>
+<use xlink:href="#pad" transform="translate(246 132.16)"/>
+<use xlink:href="#pad" transform="translate(126 76.16)"/>
+<use xlink:href="#pad" transform="translate(236 137.76)"/>
+<use xlink:href="#pad" transform="translate(116 81.76)"/>
+<use xlink:href="#pad" transform="translate(226 143.36)"/>
+<use xlink:href="#pad" transform="translate(106 87.36)"/>
+<use xlink:href="#pad" transform="translate(216 148.96)"/>
+<use xlink:href="#pad" transform="translate(96 92.96)"/>
+<use xlink:href="#pad" transform="translate(206 154.56)"/></g>
+<g transform="translate(380 228) scale(1 1)"><use xlink:href="#pad" transform="translate(160 95.2)"/>
+<use xlink:href="#pad" transform="translate(222 129.92)"/>
+<use xlink:href="#pad" transform="translate(150 100.8)"/>
+<use xlink:href="#pad" transform="translate(212 135.52)"/>
+<use xlink:href="#pad" transform="translate(140 106.4)"/>
+<use xlink:href="#pad" transform="translate(202 141.12)"/>
+<use xlink:href="#pad" transform="translate(130 112)"/>
+<use xlink:href="#pad" transform="translate(192 146.72)"/></g>
+</g>
+<g fill="url(#shadow)">
+  <ellipse cx="149" cy="193" rx="111" ry="60"/>
+  <ellipse cx="382" cy="249" rx="156" ry="87"/>
+  <ellipse cx="227" cy="367" rx="113" ry="51" transform="rotate(-13 227 367)"/>
+  <ellipse cx="557" cy="369" rx="72" ry="36"/>
+  <ellipse cx="614" cy="215" rx="122" ry="40" transform="rotate(-27 614 215)"/>
+</g>
+<use xlink:href="#passive" transform="translate(368 334)"/><use xlink:href="#passive" transform="translate(350 344.08)"/>
+
+<!-- Camera, sensor mount, barrel rings and optical coatings. -->
+<g transform="translate(145 170)">
+  <path d="M-84-9 0-56.04 84-9V1L0 48.04-84 1Z" fill="#11111b"/>
+  <path d="M-84-9 0 38.04V48.04L-84 1Z" fill="#353343"/>
+  <path d="M-84-9 0-56.04 84-9 0 38.04Z" fill="url(#graphite)" stroke="#57535d" stroke-width="1.5"/>
+  <use xlink:href="#screw" transform="translate(-69 -9)"/><use xlink:href="#screw" transform="translate(69 -9)"/><use xlink:href="#screw" transform="translate(0 30)"/>
+  <path d="M-53-48 0-77.68 53-48V-9L0 20.68-53-9Z" fill="#131420"/>
+  <path d="M-53-48 0-18.32V20.68L-53-9Z" fill="url(#graphite)"/>
+  <path d="M-53-48 0-77.68 53-48 0-18.32Z" fill="#5c5b68"/>
+  <path d="M-45-85V-48a45 25.2 0 0 0 90 0V-85Z" fill="url(#barrel)" stroke="#12131d" stroke-width="1.5"/>
+  <path d="M-45 -70a45 25.2 0 0 0 90 0" stroke="#11111d" stroke-width="2"/>
+<path d="M-45 -64a45 25.2 0 0 0 90 0" stroke="#11111d" stroke-width="2"/>
+<path d="M-45 -58a45 25.2 0 0 0 90 0" stroke="#11111d" stroke-width="2"/>
+<path d="M-45 -52a45 25.2 0 0 0 90 0" stroke="#11111d" stroke-width="2"/>
+  <path d="M-45-76a45 25.2 0 0 0 90 0" stroke="#ffd6a6" stroke-width="3.5"/>
+  <g transform="translate(0 -85) scale(1 .56)">
+    <circle r="45" fill="#161624" stroke="#747380" stroke-width="2"/>
+    <circle r="38" fill="#10101b" stroke="#414151" stroke-width="3"/>
+    <circle r="31" fill="url(#glass)"/>
+    <circle r="20" fill="#121126" stroke="#726776" stroke-width="1.3"/>
+    <circle r="13" fill="#070814"/>
+    <ellipse cx="-11" cy="-12" rx="8" ry="5.5" fill="#fff8e6"/>
+    <circle cx="11" cy="7" r="4.2" fill="#ffa48f"/>
+    <path d="M-24 11Q-21 20-9 24" stroke="#b0b6e9" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</g>
+<!-- The display is seated in a connector parallel to its lower edge. -->
+<g transform="translate(533 249)">
+  <path d="M-18-6 137-92.8 172-73.2V-65L17 21.8-18 2.2Z" fill="#171623"/>
+  <path d="M-18-6 17 13.6V21.8L-18 2.2Z" fill="#454353"/>
+  <path d="M-18-6 137-92.8 172-73.2 17 13.6Z" fill="#595668"/>
+  <path d="M13 10.36 165-74.76" stroke="#262539" stroke-width="2.2" stroke-linecap="round"/>
+  <g transform="matrix(1 -.56 0 1 0 -4)">
+    <path d="M-13-12V-126Q-13-132-7-132H148L161-117H0V2Z" fill="#242434" stroke="#191a29" stroke-width="2"/>
+    <path d="M-12-130Q-11-133-7-133H147Q151-133 154-129L165-116H0Z" fill="#626171"/>
+    <rect x="-1" y="-119" width="168" height="122" rx="6" fill="#292936" stroke="#11121e" stroke-width="2.4"/>
+    <rect x="7" y="-111" width="152" height="106" rx="3.5" fill="url(#screen)" stroke="#575766" stroke-width="1.6"/>
+    <path d="M9-107Q9-109 12-109H98L43-7H10Z" fill="#fff" opacity=".035"/>
+    <path d="M42-82v-13h14m54 0h14v13m0 48v13h-14m-54 0H42v-13" stroke="#ff613c" stroke-width="3.3"/>
+    <g transform="translate(50 -86) scale(4)">
+      <path fill="#fff5db" d="M0 9h3V7h3V5h2V3h1V2h1V1h3v1h1v5h-1v2h-1v1h-2v1H4v-1H2v1H0Z"/>
+      <path fill="#ff653f" d="M0 3h3v1h3v1h2v1h2v2H8v1H4V8H3V7H2V6H1V5H0Zm14 1h2v1h-2ZM6 11h1v2H6Zm4 0h1v2h-1Z"/>
+      <path fill="#11111e" d="M11 3h1v1h-1Z"/>
+    </g>
+    <path d="M16-15h12m3 0h5" stroke="#747485" stroke-width="2.2"/>
+    <circle cx="149" cy="-101" r="3" fill="#ff6340"/>
+  </g>
+</g>
+<!-- Microcontroller and formed leads -->
+<g transform="translate(380 228)">
+  <g transform="scale(-1 1)"><use xlink:href="#rear" transform="translate(86 -8.96)"/>
+<use xlink:href="#rear" transform="translate(76 -14.56)"/>
+<use xlink:href="#rear" transform="translate(66 -20.16)"/>
+<use xlink:href="#rear" transform="translate(56 -25.76)"/>
+<use xlink:href="#rear" transform="translate(46 -31.36)"/>
+<use xlink:href="#rear" transform="translate(36 -36.96)"/>
+<use xlink:href="#rear" transform="translate(26 -42.56)"/>
+<use xlink:href="#rear" transform="translate(16 -48.16)"/></g>
+<g transform="scale(1 1)"><use xlink:href="#rear" transform="translate(86 -8.96)"/>
+<use xlink:href="#rear" transform="translate(76 -14.56)"/>
+<use xlink:href="#rear" transform="translate(66 -20.16)"/>
+<use xlink:href="#rear" transform="translate(56 -25.76)"/>
+<use xlink:href="#rear" transform="translate(46 -31.36)"/>
+<use xlink:href="#rear" transform="translate(36 -36.96)"/>
+<use xlink:href="#rear" transform="translate(26 -42.56)"/>
+<use xlink:href="#rear" transform="translate(16 -48.16)"/></g>
+  <path d="M-102-26 0-83.12 102-26V-4L0 53.12-102-4Z" fill="#14141e" stroke="#171621" stroke-linejoin="round" stroke-width="3"/>
+  <path d="M-102-26 0 31.12V53.12L-102-4Z" fill="#343343"/>
+  <g transform="scale(-1 1)"><use xlink:href="#lead" transform="translate(86 8.96)"/>
+<use xlink:href="#lead" transform="translate(76 14.56)"/>
+<use xlink:href="#lead" transform="translate(66 20.16)"/>
+<use xlink:href="#lead" transform="translate(56 25.76)"/>
+<use xlink:href="#lead" transform="translate(46 31.36)"/>
+<use xlink:href="#lead" transform="translate(36 36.96)"/>
+<use xlink:href="#lead" transform="translate(26 42.56)"/>
+<use xlink:href="#lead" transform="translate(16 48.16)"/></g>
+<g transform="scale(1 1)"><use xlink:href="#lead" transform="translate(86 8.96)"/>
+<use xlink:href="#lead" transform="translate(76 14.56)"/>
+<use xlink:href="#lead" transform="translate(66 20.16)"/>
+<use xlink:href="#lead" transform="translate(56 25.76)"/>
+<use xlink:href="#lead" transform="translate(46 31.36)"/>
+<use xlink:href="#lead" transform="translate(36 36.96)"/>
+<use xlink:href="#lead" transform="translate(26 42.56)"/>
+<use xlink:href="#lead" transform="translate(16 48.16)"/></g>
+  <path d="M-102-26 0-83.12 102-26 0 31.12Z" fill="url(#graphite)" stroke="#5a5867" stroke-linejoin="round" stroke-width="2.2"/>
+  <path d="M-85-26 0-73.6 85-26 0 21.6Z" stroke="#737182" stroke-width="1.15"/>
+  <ellipse cx="-83" cy="-19" rx="3.2" ry="1.8" fill="#fdf3da"/>
+  <g transform="matrix(.56 .3136 -.56 .3136 0 -57.36)" fill="#fff4db">
+    <path d="M77 7.92C69 2.8 60 0 50 0C22 0 0 22 0 50C0 78 22 100 50 100C60 100 69 97.2 77 92.08L64.3 72.3C60 75.1 55 76.5 50 76.5C35 76.5 23.5 65 23.5 50C23.5 35 35 23.5 50 23.5C55 23.5 60 24.9 64.3 27.7Z"/>
+    <path fill="#ff5b39" d="M71 32H85V43H96V57H85V68H71V57H60V43H71Z"/>
+  </g>
+</g>
+<!-- Signal monitor -->
+<g transform="translate(221 347.28)">
+  <path d="M-93-2.48 17-64.08 93-21.52V-9.52L-17 52.08-93 9.52Z" fill="#12121d"/>
+  <path d="M-93-2.48-17 40.08V52.08L-93 9.52Z" fill="#353442"/>
+  <g transform="matrix(1 -.56 1 .56 0 -12)">
+    <rect x="-55" y="-38" width="110" height="76" fill="url(#graphite)" stroke="#615f69" stroke-width="1.4"/>
+    <rect x="-48" y="-31" width="96" height="62" rx="6" fill="url(#screen)" stroke="#0c0b15" stroke-width="2"/>
+    <path d="M-42 0h84M-42-15h84M-42 15h84" stroke="#4e485c" stroke-width=".7"/>
+    <path d="M-39.9 -2v4M-34.2 -5v10M-28.5 -10v20M-22.8 -17v34M-17.1 -11v22M-11.4 -5v10M-5.7 -8v16M0.0 -18v36M5.7 -23v46M11.4 -14v28M17.1 -7v14M22.8 -4v8M28.5 -8v16M34.2 -6v12M39.9 -2v4" stroke="#ff683e" stroke-width="3.1" stroke-linecap="round"/>
+  </g>
+</g>
+<!-- Microphone -->
+<g transform="translate(550 352.32)">
+  <path d="M-62-5 0-39.72 62-5V1L0 35.72-62 1Z" fill="#1b1b27"/>
+  <path d="M-62-5 0-39.72 62-5 0 29.72Z" fill="url(#graphite)" stroke="#535362"/>
+  <use xlink:href="#screw" transform="translate(-48 -5)"/><use xlink:href="#screw" transform="translate(48 -5)"/>
+  <path d="M-31-30V-5a31 17.36 0 0 0 62 0V-30Z" fill="url(#aluminium)" stroke="#857873" stroke-width="1"/>
+  <path d="M-31-12a31 17.36 0 0 0 62 0" stroke="#74645e" stroke-width="1.5"/>
+  <ellipse cy="-30" rx="31" ry="17.36" fill="#fff0d6" stroke="#fff3db" stroke-width="1.5"/>
+  <ellipse cy="-30" rx="25" ry="14" stroke="#c9bfb0" stroke-width="1.4"/>
+  <g transform="translate(0 -30) scale(1 .56)" fill="#292833">
+    <circle r="4"/><circle transform="rotate(0)" cx="11" r="2.8"/>
+<circle transform="rotate(60)" cx="11" r="2.8"/>
+<circle transform="rotate(120)" cx="11" r="2.8"/>
+<circle transform="rotate(180)" cx="11" r="2.8"/>
+<circle transform="rotate(240)" cx="11" r="2.8"/>
+<circle transform="rotate(300)" cx="11" r="2.8"/>
+  </g>
+</g>
+</svg>
